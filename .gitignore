@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+
+# Large video/data files
+data/raw/
+data/processed/
+
+# Generated outputs
+outputs/
+
+# YOLO model weights
+*.pt
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
